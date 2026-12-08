@@ -86,6 +86,15 @@
   .card li{padding:7px 0;border-top:1px solid #e4dcd4;font-size:15px}
   .card--plain {border: none;box-shadow: none; background: none;}
   .note{font-size:13.5px;color:#7a7267;font-style:italic}
+  
+  .social{display:flex;gap:12px;align-items:center}
+.hero .social{margin-top:26px;justify-content:center}
+.social a{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--pink);color:var(--ink);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);text-decoration:none}
+.social a:hover,.social a:focus-visible{transform:translate(1px,1px);box-shadow:2px 2px 0 var(--ink)}
+.social svg{width:22px;height:22px;display:block}
+footer .social a{width:38px;height:38px;box-shadow:2px 2px 0 var(--ink)}
+footer .social svg{width:19px;height:19px}
+@media (min-width:821px){ .hero .social{justify-content:flex-start} }
 
   .venue-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px}
   .venue-grid h3{font-size:18px;margin:20px 0 8px}
@@ -225,6 +234,14 @@
     <div class="cta">
       <a class="btn solid" href="#abstracts" target="_blank" rel="noopener">Register & submit your abstract</a>
     </div>
+	<div class="social">
+      <a href="PASTE-INSTAGRAM-URL-HERE" target="_blank" rel="noopener" aria-label="EMPSEB on Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+      <a href="PASTE-BLUESKY-URL-HERE" target="_blank" rel="noopener" aria-label="EMPSEB on Bluesky">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
+      </a>
+    </div>
     </div>
   </div>
 </section>
@@ -278,8 +295,8 @@
       <div class="sched-day">
         <h3><span class="num" style="--c:#f0d4b0">2</span><span>Tue 1 June</span></h3>
         <div class="ev meal"><time>07:00 – 09:00</time><b>Breakfast</b></div>
-        <div class="ev keynote"><time>09:15 – 10:00</time><b>Keynote #2</b> Mali Ah-King</div>
-        <div class="ev break"><time>10:00 – 10:15</time><b>Coffee break</b></div>
+        <div class="ev keynote"><time>09:15 – 10:00</time><b>Keynote #2</b> Malin Ah-King</div>
+        <div class="ev break"><time>10:00 – 10:15</time><b>Break</b></div>
         <div class="ev-row">
           <div class="ev talk"><time>10:30 – 12:00</time><b>Session 1A</b></div>
           <div class="ev talk"><time>10:30 – 12:00</time><b>Session 1B</b></div>
@@ -294,7 +311,7 @@
           <div class="ev talk"><time>15:30 – 17:00</time><b>Session 3A</b></div>
           <div class="ev talk"><time>15:30 – 17:00</time><b>Session 3B</b></div>
         </div>
-        <div class="ev break"><time>17:00 – 17:15</time><b>Coffee break</b></div>
+        <div class="ev break"><time>17:00 – 17:15</time><b>Break</b></div>
         <div class="ev keynote"><time>17:30 – 19:00</time><b>DEI</b> World Café</div>
         <div class="ev meal"><time>19:00 – 20:00</time><b>Dinner</b></div>
         <div class="ev social"><time>from 20:30</time><b>Social event</b></div>
@@ -305,13 +322,13 @@
         <h3><span class="num" style="--c:#efe3b5">3</span><span>Wed 2 June</span></h3>
         <div class="ev meal"><time>07:00 – 09:00</time><b>Breakfast</b></div>
         <div class="ev workshop"><time>09:00 – 10:30</time><b>Workshop</b>TBA</div>
-        <div class="ev break"><time>10:30 – 10:45</time><b>Coffee break</b></div>
+        <div class="ev break"><time>10:30 – 10:45</time><b>Break</b></div>
         <div class="ev-row">
           <div class="ev talk"><time>11:00 – 12:30</time><b>Session 4A</b></div>
           <div class="ev talk"><time>11:00 – 12:30</time><b>Session 4B</b></div>
         </div>
         <div class="ev meal"><time>12:30 – 14:00</time><b>Lunch</b></div>
-        <div class="ev keynote"><time>14:00 – 15:00</time><b>Keynote #3</b> Speaker TBA</div>
+        <div class="ev keynote"><time>14:00 – 15:00</time><b>Keynote #3</b> Mazin Qumsiyeh</div>
         <div class="ev break"><time>15:00 – 15:30</time><b>Coffee break</b></div>
         <div class="ev-row">
           <div class="ev talk"><time>15:30 – 17:00</time><b>Session 5A</b></div>
@@ -327,7 +344,7 @@
         <h3><span class="num" style="--c:#cddcc0">4</span><span>Thu 3 June</span></h3>
         <div class="ev meal"><time>07:00 – 09:00</time><b>Breakfast</b></div>
         <div class="ev workshop"><time>09:00 – 11:00</time><b>Workshop</b> Outdoor excursion</div>
-        <div class="ev keynote"><time>11:00 – 12:00</time><b>Keynote #4</b> Speaker TBA</div>
+        <div class="ev keynote"><time>11:00 – 12:00</time><b>Keynote #4</b> Fabrizio Mafessoni</div>
         <div class="ev meal"><time>12:00 – 13:00</time><b>Lunch</b></div>
         <div class="ev keynote"><time>13:30 – 14:30</time><b>Keynote #5</b> Hans Recknagel</div>
         <div class="ev break"><time>14:30 – 15:00</time><b>Coffee break</b></div>
@@ -335,7 +352,7 @@
           <div class="ev talk"><time>15:00 – 16:30</time><b>Session 6A</b></div>
           <div class="ev talk"><time>15:00 – 16:30</time><b>Session 6B</b></div>
         </div>
-        <div class="ev break"><time>16:30 – 16:45</time><b>Coffee break</b></div>
+        <div class="ev break"><time>16:30 – 16:45</time><b>Break</b></div>
         <div class="ev-row">
           <div class="ev talk"><time>16:45 – 18:15</time><b>Session 7A</b></div>
           <div class="ev talk"><time>16:45 – 18:15</time><b>Session 7B</b></div>
@@ -412,6 +429,7 @@
   <li>Genome evolution and structure</li>
   <li>Life-history and evolutionary developmental biology</li>
   <li>Sex</li>
+  <li>Sexuality and gender</li>
   <li>Biological interactions</li>
   <li>Evolutionary behavioural ecology</li>
   <li>Conservation evolutionary biology and global change</li>
@@ -451,7 +469,7 @@
         <h3>Rogla</h3>
         <p>Rogla is a mountain plateau in the Pohorje range in eastern Slovenia, sitting at around 1,500 m among dense spruce forest. It's a quiet, self-contained setting — walking trails leave straight from the accommodation, and there's little to distract from the science (or the forest air).</p>
         <h3>Accommodation</h3>
-        <p>All participants stay at <strong>Hotel Rogla ***Superior</strong>, which is also where the meeting takes place, so the talk rooms are just a short walk from your bed. The hotel has its own restaurant serving breakfast, lunch and dinner buffets with regional dishes, as well as a wellness area with a pool and saunas for unwinding after a long day of talks.</p>
+        <p>All participants stay at <strong><a href="https://www.rogla.eu/en/accommodation/hotel-rogla-superior/" target="_blank" rel="noopener" class="textlink">Hotel Rogla ***Superior</a></strong>, which is also where the meeting takes place, so the talk rooms are just a short walk from your bed. The hotel has its own restaurant serving breakfast, lunch and dinner buffets with regional dishes, as well as a wellness area with a pool and saunas for unwinding after a long day of talks.</p>
         <p style="margin-top:12px">Rooms are shared between participants, in keeping with EMPSEB tradition. It's a great way to get to know your fellow PhD students. If you have any questions or special requirements regarding the shared rooms, please don't hesitate to contact us at <a href="mailto:empsebconf@gmail.com" style="text-decoration:underline">empsebconf@gmail.com</a>.</p>
       </div>
            <div>
@@ -660,7 +678,15 @@ src="data:image/webp;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAMCAgMCAgMDAwMEAwME
 
 <footer>
   <div class="wrap">
-    <div>EMPSEB 32 · Zreče, Slovenia · 31 May – 4 June 2027</div>
+    <div>EMPSEB 32 · Rogla, Slovenia · 31 May – 4 June 2027</div>
+    <div class="social">
+      <a href="https://www.instagram.com/empsebconf/" target="_blank" rel="noopener" aria-label="EMPSEB on Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+      <a href="https://bsky.app/profile/empseb.bsky.social" target="_blank" rel="noopener" aria-label="EMPSEB on Bluesky">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
+      </a>
+    </div>
     <div><a href="mailto:empsebconf@gmail.com">empsebconf@gmail.com</a></div>
   </div>
 </footer>
